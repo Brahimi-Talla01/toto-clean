@@ -9,7 +9,7 @@ export interface Todo {
 
 export interface CreateTodoDTO {
     title: string;
-    description: string;
+    description?: string;
     completed?: boolean;
 }
 

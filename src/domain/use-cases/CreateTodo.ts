@@ -13,8 +13,9 @@ export class CreateTodo {
 
         // Validation des données
         const validation = TodoEntity.isValid(data);
-        if (!validation) {
-            throw new Error(validation.error);  
+
+        if (!validation.valid) {
+            throw new Error(validation.error || "Validation failed with no error message.");  
         }
 
         // Nettoyer les données 
